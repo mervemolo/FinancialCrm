@@ -39,7 +39,7 @@
             this.label4 = new System.Windows.Forms.Label();
             this.txtBillTitle = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
-            this.txtBİllId = new System.Windows.Forms.TextBox();
+            this.BtnBanks_Form = new System.Windows.Forms.TextBox();
             this.panel2 = new System.Windows.Forms.Panel();
             this.button6 = new System.Windows.Forms.Button();
             this.button8 = new System.Windows.Forms.Button();
@@ -47,7 +47,7 @@
             this.button7 = new System.Windows.Forms.Button();
             this.button5 = new System.Windows.Forms.Button();
             this.button4 = new System.Windows.Forms.Button();
-            this.button2 = new System.Windows.Forms.Button();
+            this.btnBanksForm = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
             this.panel1 = new System.Windows.Forms.Panel();
@@ -174,13 +174,13 @@
             this.label2.TabIndex = 18;
             this.label2.Text = "Başlık:";
             // 
-            // txtBİllId
+            // BtnBanks_Form
             // 
-            this.txtBİllId.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.txtBİllId.Location = new System.Drawing.Point(307, 38);
-            this.txtBİllId.Name = "txtBİllId";
-            this.txtBİllId.Size = new System.Drawing.Size(512, 27);
-            this.txtBİllId.TabIndex = 17;
+            this.BtnBanks_Form.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.BtnBanks_Form.Location = new System.Drawing.Point(307, 38);
+            this.BtnBanks_Form.Name = "BtnBanks_Form";
+            this.BtnBanks_Form.Size = new System.Drawing.Size(512, 27);
+            this.BtnBanks_Form.TabIndex = 17;
             // 
             // panel2
             // 
@@ -261,17 +261,18 @@
             this.button4.Text = "Banka Hareketleri";
             this.button4.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btnBanksForm
             // 
-            this.button2.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
-            this.button2.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
-            this.button2.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
-            this.button2.Location = new System.Drawing.Point(29, 85);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(150, 36);
-            this.button2.TabIndex = 1;
-            this.button2.Text = "Bankalar";
-            this.button2.UseVisualStyleBackColor = true;
+            this.btnBanksForm.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
+            this.btnBanksForm.Font = new System.Drawing.Font("Calibri", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(162)));
+            this.btnBanksForm.ForeColor = System.Drawing.SystemColors.ButtonHighlight;
+            this.btnBanksForm.Location = new System.Drawing.Point(29, 85);
+            this.btnBanksForm.Name = "btnBanksForm";
+            this.btnBanksForm.Size = new System.Drawing.Size(150, 36);
+            this.btnBanksForm.TabIndex = 1;
+            this.btnBanksForm.Text = "Bankalar";
+            this.btnBanksForm.UseVisualStyleBackColor = true;
+            this.btnBanksForm.Click += new System.EventHandler(this.btnBanksForm_Click);
             // 
             // button1
             // 
@@ -305,7 +306,7 @@
             this.panel1.Controls.Add(this.button7);
             this.panel1.Controls.Add(this.button5);
             this.panel1.Controls.Add(this.button4);
-            this.panel1.Controls.Add(this.button2);
+            this.panel1.Controls.Add(this.btnBanksForm);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Location = new System.Drawing.Point(-3, -1);
             this.panel1.Name = "panel1";
@@ -328,7 +329,7 @@
             this.Controls.Add(this.label4);
             this.Controls.Add(this.txtBillTitle);
             this.Controls.Add(this.label2);
-            this.Controls.Add(this.txtBİllId);
+            this.Controls.Add(this.BtnBanks_Form);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.panel1);
             this.Name = "FrmBillings";
@@ -355,7 +356,7 @@
         private System.Windows.Forms.Label label4;
         private System.Windows.Forms.TextBox txtBillTitle;
         private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.TextBox txtBİllId;
+        private System.Windows.Forms.TextBox BtnBanks_Form;
         private System.Windows.Forms.Panel panel2;
         private System.Windows.Forms.Button button6;
         private System.Windows.Forms.Button button8;
@@ -363,7 +364,7 @@
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button5;
         private System.Windows.Forms.Button button4;
-        private System.Windows.Forms.Button button2;
+        private System.Windows.Forms.Button btnBanksForm;
         private System.Windows.Forms.Button button1;
         private System.Windows.Forms.Label label1;
         private System.Windows.Forms.Panel panel1;

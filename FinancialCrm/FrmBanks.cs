@@ -11,9 +11,9 @@ using System.Windows.Forms;
 
 namespace FinancialCrm
 {
-    public partial class FrmBanks : Form
+    public partial class btnBİllForm : Form
     {
-        public FrmBanks()
+        public btnBİllForm()
         {
             InitializeComponent();
         }
@@ -44,6 +44,13 @@ namespace FinancialCrm
             //Banka Hareketleri
             var bankProcess5 = db.BankProcecsses.OrderByDescending(x => x.BankProcessId).Take(5).Skip(4).FirstOrDefault();
             lblBankProcess5.Text = bankProcess5.Description + " " + bankProcess5.Amount + " " + bankProcess5.ProcessDate;
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            FrmBillings frmBillings = new FrmBillings();
+            frmBillings.Show();
+            this.Hide();
         }
     }
 }

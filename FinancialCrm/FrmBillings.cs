@@ -49,7 +49,7 @@ namespace FinancialCrm
 
         private void btnBillDelete_Click(object sender, EventArgs e)
         {
-            int id = int.Parse(txtBİllId.Text);
+            int id = int.Parse(BtnBanks_Form.Text);
             var deletedValue = db.Bills.Where(x => x.BillId.Equals(id)).FirstOrDefault();
             db.Bills.Remove(deletedValue);
             db.SaveChanges();
@@ -60,7 +60,7 @@ namespace FinancialCrm
 
         private void button11_Click(object sender, EventArgs e)
         {
-            int id = int.Parse(txtBİllId.Text);
+            int id = int.Parse(BtnBanks_Form.Text);
             var updatedValue=db.Bills.Where(x=>x.BillId.Equals((int)id)).FirstOrDefault();
             updatedValue.BillTitle = txtBillTitle.Text;
             updatedValue.BillAmount = decimal.Parse(txtBillAmount.Text);
@@ -70,6 +70,14 @@ namespace FinancialCrm
             var values = db.Bills.ToList();
             dataGridView1.DataSource = values;
             
+
+        }
+
+        private void btnBanksForm_Click(object sender, EventArgs e)
+        {
+            btnBİllForm frmBanks = new btnBİllForm();
+            frmBanks.Show();
+            this.Hide();
 
         }
     }
