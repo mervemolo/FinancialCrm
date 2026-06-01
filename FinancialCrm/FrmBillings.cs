@@ -69,7 +69,7 @@ namespace FinancialCrm
             MessageBox.Show("Ödeme Başarılı Bir Şekilde Sisteme Güncellendi", "Ödeme & Faturalar", MessageBoxButtons.OK, MessageBoxIcon.Information);
             var values = db.Bills.ToList();
             dataGridView1.DataSource = values;
-            //
+            
 
         }
     }
