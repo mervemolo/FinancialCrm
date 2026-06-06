@@ -87,7 +87,7 @@ namespace FinancialCrm
             if (count % 4 == 1)
             {
                 var internetFaturasi = db.Bills.Where(x => x.BillTitle == "İnternet Faturası").Select(y => y.BillAmount).FirstOrDefault();
-                lblBİllingTitle.Text = "İnternet Faturası";
+                lblBİllingTitle.Text = "İnternet Faturasıı";
                 lblBillAmount.Text = internetFaturasi.ToString() + " ₺";
             }
 
